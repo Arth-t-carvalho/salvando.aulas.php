@@ -1,0 +1,74 @@
+/* Fonte similar à usada nos sistemas da Apple */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+    background-color: #f5f5f7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+  }
+  
+  form {
+    background: #fff;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    width: 100%;
+    max-width: 360px;
+    box-sizing: border-box;
+  }
+  
+  form h2 {
+    font-weight: 600;
+    margin-bottom: 30px;
+    color: #1d1d1f;
+    font-size: 24px;
+  }
+  
+  label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+    color: #6e6e73;
+  }
+  
+  input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #d2d2d7;
+    border-radius: 12px;
+    font-size: 16px;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    background-color: #f9f9f9;
+  }
+  
+  input:focus {
+    border-color: #0071e3;
+    box-shadow: 0 0 0 4px rgba(0,113,227,0.2);
+    outline: none;
+    background-color: #fff;
+  }
+  
+  button {
+    width: 100%;
+    padding: 14px;
+    background-color: #0071e3;
+    color: #fff;
+    font-size: 16px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+  }
+  
+  button:hover {
+    background-color: #005bb5;
+  }
+  
+  button:active {
+    background-color: #004a99;
+  }
+  

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Escolha a Opção Certa</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            padding-top: 100px;
+        }
+
+        button {
+            margin: 10px;
+            padding: 15px 30px;
+            font-size: 20px;
+            cursor: pointer;
+            border-radius: 8px;
+            border: none;
+            background-color: #8c52ff;
+            color: white;
+            transition: background-color 0.3s;
+        }
+
+        button:hover {
+            background-color: #6a30cc;
+        }
+
+        #resposta {
+            margin-top: 30px;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        #grr {
+            margin-top: 15px;
+            font-size: 20px;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Qual é o certo?</h1>
+    <p>Escolha a forma correta de escrever:</p>
+
+    <button onclick="verificarResposta('oq')">oq</button>
+    <button onclick="verificarResposta('o que?')">o que?</button>
+
+    <div id="resposta"></div>
+    <div id="grr"></div>
+
+    <script>
+        function verificarResposta(opcao) {
+            const resposta = document.getElementById("resposta");
+            const grr = document.getElementById("grr");
+
+            if (opcao === "o que?") {
+                resposta.innerHTML = "Um grr";
+                resposta.style.color = "green";
+            } else {
+                resposta.innerHTML = "um grr";
+                resposta.style.color = "red";
+            }
+        }
+    </script>
+
+</body>
+</html>
